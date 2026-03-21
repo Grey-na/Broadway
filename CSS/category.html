@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-300">
+    <div class="flex h-screen">
+        <aside class="w-64 bg-white shadow-md">
+            <h3 class="p-4 font-bold text-xl border-b text-[#a3a1a1]">Dashboard</h3>
+            <ul>
+                <li><a href="category.html" class="block px-4 py-2 hover:bg-gray-400 text-[#a3a1a1]">Category</a></li>
+                <li><a href="news.html" class="block px-4 py-2 hover:bg-gray-400 text-[#a3a1a1]">News</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-gray-400 text-[red]">Logout</a></li>
+            </ul>
+        </aside>
+        <main class="flex-1 p-6 ">
+            <div class="bg-white p-5 shadow-lg"> <!--h-full-->
+                <h3 class="text-2xl font-bold">Add New Category</h3>
+                <form action="" class="flex gap-3 my-4">
+                    <input type="text" class="w-full border p-2" name="" placeholder="Enter Category Name">
+                    <button class="bg-blue-600 p-2 text-white">Add</button>
+                </form>
+                <table class="w-full table-auto border-collapse">
+                    <tr class="bg-gray-400 ">
+                        <th class="border">S.N</th>
+                        <th class="border">Category Name</th>
+                        <th class="border">Action</th>
+                    </tr>
+                    <tr>
+                        <td class="px-4  py-2 border text-center
+                        
+                        ">1</td>
+                        <td class="px-4  py-2 border text-center">National</td>
+                        <td class="px-4  py-2 border text-end">
+                            <button class="bg-green-500 text-white px-3 py-1 roundedd hover:bg-green-700 cursor-pointer mr-2">Edit</button>
+                            <button class="bg-red-500 text-white px-3 py-1 roundedd hover:bg-red-700 cursor-pointer mr-2">Delete</button>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </main>
+    </div>
+    
+</body>
+</html>
